@@ -49,19 +49,19 @@ workflow (and on demand via *Run workflow*):
    * - Metric
      - Value
    * - AFP snapshot
-     - afp-2026-11-16
+     - afp-2026-11-19
    * - Files sampled
      - 500
    * - Parse coverage
-     - 32.6% (163 parsed)
+     - 34.0% (170 parsed)
    * - Timeouts (> 15s)
-     - 25.4% (127)
+     - 22.8% (114)
    * - Throughput
-     - 0.73 files/s · 0.021 MB/s (×4 workers)
+     - 0.77 files/s · 0.023 MB/s (×4 workers)
    * - Median parse time (parsed files)
-     - 2.335 s
+     - 2.722 s
    * - Measured
-     - 2026-11-16 12:43 UTC
+     - 2026-11-23 14:23 UTC
 
 *Coverage is the share of a seeded random sample of AFP theory files that parse within the timeout; a whole file counts as failed if any statement fails. Updated weekly by the metrics workflow.*
 
