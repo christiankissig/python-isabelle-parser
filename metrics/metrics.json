@@ -1,17 +1,17 @@
 {
-  "afp_version": "afp-2026-12-04",
+  "afp_version": "afp-2026-12-12",
   "sample_size": 500,
   "workers": 4,
   "timeout_budget_s": 15,
-  "ok": 140,
-  "fail": 224,
-  "timeout": 136,
+  "ok": 162,
+  "fail": 238,
+  "timeout": 100,
   "error": 0,
-  "coverage_pct": 28.0,
-  "timeout_pct": 27.2,
-  "wall_seconds": 737.5,
-  "files_per_sec": 0.68,
-  "mb_per_sec": 0.02,
-  "median_ok_parse_s": 3.975,
-  "measured_at": "2026-12-07 15:05 UTC"
+  "coverage_pct": 32.4,
+  "timeout_pct": 20.0,
+  "wall_seconds": 563.1,
+  "files_per_sec": 0.89,
+  "mb_per_sec": 0.025,
+  "median_ok_parse_s": 1.979,
+  "measured_at": "2026-12-14 20:43 UTC"
 }
